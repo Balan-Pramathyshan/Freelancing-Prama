@@ -1,0 +1,7 @@
+terminal command and after this will run on browser
+
+cd Portfolio
+npm install
+npm run dev
+
+For run on Browser :-  http://localhost:5173/
